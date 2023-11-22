@@ -1,0 +1,1 @@
+Data files are found in this [folder](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/tree/2d58c38b88ee90a5af0b80c05ac46888bdebe808/Virtual%20screen%20GS%20raw%20data)
