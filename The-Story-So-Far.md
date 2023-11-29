@@ -1,10 +1,15 @@
 #### Current status
 This project has reached **step 2** in the [AViDD hit confirmation cascade](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/). 
 
-### Virtual screen
-In this project a new possible binding site on the DENV Rdrp was identified, named the green site. Compounds from the [enamine library] were docked and 64 compounds were selected for cell-based screening based on their docking score. 
 
-*Information on virtual screen is pending*
+### Virtual screen
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/d99666a8-1e62-4738-8294-ba039bac8306)
+
+In this project a new possible binding site on the DENV2 NS5 (Rdrp) was identified, named the green site. This site is located in a druggable cavity of the protein, and the residues in the site are conserved across viruses. A virtual screen protocol using AI was established that facilitated a screen of the full [enamine library](https://enamine.net/compound-libraries/libraries-catalog). This generated both de novo hits (50 proposed) and purchasable hits (150 proposed). Of the 150 purchasable compounds, 64* were selected for cell-based screening.
+
+
+*) Plate limitation
 
 
 ### Results from assays
@@ -12,10 +17,11 @@ The selected compounds were screened against DENV2 Rdrp [picogreen assay] to det
 
 <p align="left">
   <img width="680" height="360" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/812cbf90-8e93-4caf-891c-6612ca6ca1f7">
-</p>
+</p>  
 
 
 
 
+_**Results from the phenotypic IC<sub>50</sub> is pending**_ 
 
 
