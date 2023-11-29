@@ -15,9 +15,14 @@ In this project a new possible binding site on the DENV2 NS5 (Rdrp) was identifi
 ### Results from assays
 The selected compounds were screened against DENV2 Rdrp [picogreen assay] to determine the IC<sub>50</sub>. Unfortunately all the tested compounds showed an IC<sub>50</sub> higher than 150 µM. The compounds were subsequently tested in a DENV2 and DENV4 [phenotypic assays] using [Huh7] cells. Of these, the 9 compounds below showed promising % inhibition and were analyzed for IC<sub>50</sub> in the assay.
 
+Filtering the compounds through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checking them in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php) showed one compound is potentially a PAIN (RA-3301).
+
 <p align="left">
-  <img width="680" height="360" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/812cbf90-8e93-4caf-891c-6612ca6ca1f7">
-</p>  
+  <img width="900" height="280" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/2fa38e2b-497a-43f2-913b-c0257cd18177">
+</p>   
+
+
+
 
 
 
