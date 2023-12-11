@@ -22,6 +22,7 @@ Filtering the compounds through the [STOPLIGHT](https://stoplight.mml.unc.edu/) 
 </p>   
 
 
+**2023-12-11**
 Determining EC<sub>50</sub> showed three compounds with antiviral effect below 10 μM: RA-3272, RA-3301, and RA-3318. For each hit outlined below, 10 compounds were purchased as an initials SAR exploration. For RA-3301, that had been previously flagged as a possible PAIN, that element was removed from the structures purchased for the expansion.
 
 <p align="left">
