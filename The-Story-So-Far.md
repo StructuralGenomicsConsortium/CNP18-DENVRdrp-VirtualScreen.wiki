@@ -13,6 +13,7 @@ In this project a new possible binding site on the DENV2 NS5 (Rdrp) was identifi
 
 
 ### Results from assays
+**2023-11-16**  
 The selected compounds were screened against DENV2 Rdrp [picogreen assay] to determine the IC<sub>50</sub>. Unfortunately all the tested compounds showed an IC<sub>50</sub> higher than 150 µM. The compounds were subsequently tested in a DENV2 and DENV4 [phenotypic assays] using [Huh7] cells. Of these, the 9 compounds below showed promising antiviral inhibition and were analyzed for EC<sub>50</sub> in the assay.
 
 Filtering the compounds through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checking them in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php) showed one compound is potentially a PAIN (RA-3301).
@@ -22,7 +23,9 @@ Filtering the compounds through the [STOPLIGHT](https://stoplight.mml.unc.edu/) 
 </p>   
 
 
-**2023-12-11**
+***
+
+**2023-12-11**  
 Determining EC<sub>50</sub> showed three compounds with antiviral effect below 10 μM: RA-3272, RA-3301, and RA-3318. For each hit outlined below, 10 compounds were purchased as an initials SAR exploration. For RA-3301, that had been previously flagged as a possible PAIN, that element was removed from the structures purchased for the expansion.
 
 <p align="left">
