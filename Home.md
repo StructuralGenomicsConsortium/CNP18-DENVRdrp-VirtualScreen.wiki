@@ -1,7 +1,7 @@
 Welcome to the CNP18-DENVRdrp-VirtualScreen wiki!
 
 
-This repository outlines one of several projects related to our efforts to identify a small molecular compound that binds to the Dengue virus RNA-dependent RNA polymerase (Rdrp). This specific This repository describes our efforts at identifying a possible hit molecule from the Enamine REAL library. 
+This repository outlines one of several projects related to our efforts to identify a small molecular compound that binds to the Dengue virus RNA-dependent RNA polymerase (RdRp). This specific repository describes our efforts at identifying a possible hit molecule from the Enamine REAL library. 
 
 To explore this wiki, please use the sidebar on the right.
 
