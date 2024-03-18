@@ -26,7 +26,7 @@ Determining EC<sub>50</sub> showed three compounds with antiviral effect below 1
 ***
 
 **2024-02-22**  
-Whole cell toxicity was determined to be above 10 μM, and while this does not rule out RA-3301 as a PAIN, it indicates the compound does not hit on many other targets. Further more, [WaveDelta tests]() showed the three hits interact with DENV2 RdRp, despite initially not in the picogreen assay. The picogreen assay does have limitations, and it is possible these compounds are outside of these limitations. While the _K_<sub>d</sub> for the three compounds are moderate, this is encouraging for future tests. Solubility has been measured in a single-point buffer-based assay - solubility is low but validity and usefulness of this data is questionable.   
+Whole cell toxicity was determined to be above 10 μM, and while this does not rule out RA-3301 as a PAIN, it indicates the compound does not hit on many other targets. Further more, [WaveDelta tests](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/WaveDeltaVScompounds2.4.24.pptx) showed the three hits interact with DENV2 RdRp, despite initially not in the picogreen assay. The picogreen assay does have limitations, and it is possible these compounds are outside of these limitations. While the _K_<sub>d</sub> for the three compounds are moderate, this is encouraging for future tests. Solubility has been measured in a single-point buffer-based assay - solubility is low but validity and usefulness of this data is questionable.   
 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/cb23173e-29a0-4a63-8b51-54b45033ecac)
