@@ -1,4 +1,4 @@
-[[The Story So Far]]
+[The Story So Far](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki)
 
 ### General information
 
