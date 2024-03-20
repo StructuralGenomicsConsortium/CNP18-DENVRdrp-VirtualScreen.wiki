@@ -31,4 +31,4 @@ This generated [three hits](https://github.com/StructuralGenomicsConsortium/CNP1
 * Expansion sent for testing in Hirsch Lab
 * Co-crystal efforts ongoing in [Arnold Lab](https://www.researchgate.net/lab/Eddy-Arnold-Lab)
 * Testing hits on mutagenic strains in plannig to support confirmation of binding mode - Baric Lab
-* Gel-based assay to confirm DENV RdRp interaction and provide information about interaction with hmtRNA - [Tchesnokov Lab](https://apps.ualberta.ca/directory/person/tchesnok)
+* Gel-based assay to confirm DENV RdRp interaction and provide information about interaction with hmtRNA - [Gotte Lab](https://apps.ualberta.ca/directory/person/gotte)
