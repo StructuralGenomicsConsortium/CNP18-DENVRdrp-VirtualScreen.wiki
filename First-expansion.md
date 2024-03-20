@@ -22,3 +22,5 @@ With the inital three hits showing activity on whole cells we set out to identif
   <img width="920" height="290" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/9d3009fa-adfd-45d4-82b0-518931f629a4">
 </p>   
 
+
+* **March 18 2024: Compounds delivered to Pearce lab for testing. Compounds enroute to Hirsch lab for testing. 
