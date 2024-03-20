@@ -23,4 +23,4 @@ With the inital three hits showing activity on whole cells we set out to identif
 </p>   
 
 
-* **March 18 2024: Compounds delivered to Pearce lab for testing. Compounds enroute to Hirsch lab for testing. 
+* **March 18 2024: Compounds delivered to Pearce lab for testing. Compounds enroute to Hirsch lab for testing.**
