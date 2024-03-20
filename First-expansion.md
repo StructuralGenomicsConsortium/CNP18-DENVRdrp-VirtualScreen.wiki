@@ -8,8 +8,17 @@ With the inital three hits showing activity on whole cells we set out to identif
 
 
 <p align="left">
-  <img width="840" height="375" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/7bc80036-07fb-4035-b215-e25eba230cb8">
-</p>  
+  <img width="845" height="375" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/c41ac9a1-e9ed-4d34-98d0-82abf764cdb7">
+</p>   
+ 
+
+<p align="left">
+  <img width="960" height="365" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/54d81843-4f73-43bd-8712-1d196e258538">
+</p>   
 
 
+
+<p align="left">
+  <img width="920" height="290" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/9d3009fa-adfd-45d4-82b0-518931f629a4">
+</p>   
 
