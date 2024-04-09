@@ -4,7 +4,7 @@ _**The picogreen assay and WaveDelta assay for the selected compounds for this p
 ***  
 
 **2023-11-16**  
-The selected compounds were screened against DENV2 Rdrp picogreen assay to determine the IC<sub>50</sub>. Unfortunately all the tested compounds showed an IC<sub>50</sub> higher than 150 µM. The compounds were subsequently tested in a DENV2 and DENV4 phenotypic assays using Huh7 cells. Of these, the 9 compounds below showed promising antiviral inhibition and were analyzed for EC<sub>50</sub> in the assay.
+The selected compounds were screened against DENV2 Rdrp picogreen assay to determine the IC<sub>50</sub>. Unfortunately all the tested compounds showed an IC<sub>50</sub> [higher than 150 µM](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/DENV%20Rdrp%20Green%20Site%20DR.xlsx). The compounds were subsequently tested in a DENV2 and DENV4 phenotypic assays using Huh7 cells. Of these, the 9 compounds below showed promising antiviral inhibition and were analyzed for EC<sub>50</sub> in [the assay](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/AVIDD2152_11_15_23.xlsx).
 
 Filtering the compounds through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checking them in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php) showed one compound is potentially a PAIN (RA-3301).
 
