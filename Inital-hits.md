@@ -4,7 +4,7 @@ _**The picogreen assay and WaveDelta assay for the selected compounds for this p
 ***  
 
 **2023-11-16**  
-The selected compounds were screened against DENV2 Rdrp [picogreen assay] to determine the IC<sub>50</sub>. Unfortunately all the tested compounds showed an IC<sub>50</sub> higher than 150 µM. The compounds were subsequently tested in a DENV2 and DENV4 [phenotypic assays] using [Huh7] cells. Of these, the 9 compounds below showed promising antiviral inhibition and were analyzed for EC<sub>50</sub> in the assay.
+The selected compounds were screened against DENV2 Rdrp picogreen assay to determine the IC<sub>50</sub>. Unfortunately all the tested compounds showed an IC<sub>50</sub> higher than 150 µM. The compounds were subsequently tested in a DENV2 and DENV4 phenotypic assays using Huh7 cells. Of these, the 9 compounds below showed promising antiviral inhibition and were analyzed for EC<sub>50</sub> in the assay.
 
 Filtering the compounds through the [STOPLIGHT](https://stoplight.mml.unc.edu/) calculator and checking them in an online [PAINs remover program](https://www.cbligand.org/PAINS/login.php) showed one compound is potentially a PAIN (RA-3301).
 
@@ -42,7 +42,7 @@ DLS data shows that aggregation is best for RA-3301, moderate for RA-3318, but p
   <img width="880" height="210" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/a930c9f5-e50d-4c29-ada3-530305cae19b">
 </p>  
 
-The gelbased assay looking at RdRp interaction for the [three hits showed]() that RA-3301 and RA-3318 had good inhibition with suitable IC<sub>50</sub> values (3.2 μM and 31.5 μM, respectively). Notably the curve fit for RA-3272 was poor and this indicate the compound does not interact well with the target RdRp.  
+The gelbased assay looking at RdRp interaction for the [three hits showed](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/UNC_Brown_p10_DENV-2_Gelbased%20Simon%20Walker.pptx) that RA-3301 and RA-3318 had good inhibition with suitable IC<sub>50</sub> values (3.2 μM and 31.5 μM, respectively). Notably the curve fit for RA-3272 was poor and this indicate the compound does not interact well with the target RdRp.  
 
 <p align="left">
   <img width="770" height="210" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/7e71dbba-ba24-4bda-ad63-de7cac7ce198)">
