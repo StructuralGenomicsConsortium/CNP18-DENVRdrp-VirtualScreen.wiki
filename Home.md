@@ -27,7 +27,7 @@ Additional data for these hits show that RA-3301 is the [top compound](https://g
 
 ***
 ### The first expansion
-Initial data from the whole cell assay test show that an analogue of RA-3301, compound RA-20636, shows a similar EC<sub>50</sub> as the parent compound but improved CC<sub>50</sub>. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. 
+In Q1 of 2024, we sent the expansion to the AViDD labs for testing and the results of these efforts are summarized [here](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Results-from-first-expansion). Initial data from the whole cell assay test show that an analogue of RA-3301, compound RA-20636, shows a similar EC<sub>50</sub> as the parent compound but improved CC<sub>50</sub>. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/612999ff-32da-4436-b7c5-5acd01a48e74)
 
@@ -40,3 +40,4 @@ Initial data from the whole cell assay test show that an analogue of RA-3301, co
 * Expansion sent for testing in gelbased assay in Gotte Lab
 * Co-crystal efforts ongoing in [Arnold Lab](https://www.researchgate.net/lab/Eddy-Arnold-Lab)
 * Testing hits on mutagenic strains in plannig to support confirmation of binding mode - Baric Lab
+* Chemistry being planned to expand on the new hits
