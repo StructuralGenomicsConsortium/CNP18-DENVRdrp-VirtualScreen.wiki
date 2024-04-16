@@ -55,7 +55,7 @@ The gelbased assay looking at RdRp interaction for the [three hits showed](https
 ***
 
 **2024-04-16**  
-To confirm RA-3272 and RA-3301 are blocking replication of the virus, and not just luciferase expression, EC<sub>90</sub> for the two compounds was determined under these conditions which showed that RA-3272 only expressed moderate inhibition of viral replication, while RA-3301 showed good inhibiton (2.3 μM on DENV2 and 2.4 μM on DENV4). 
+To confirm RA-3272 and RA-3301 are blocking replication of the virus, and not just luciferase expression, EC<sub>90</sub> for the two compounds was tested under these conditions which showed that RA-3272 only expressed [moderate inhibition](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/GreenSite_4_12_24_Antiviral%20replication%20Jessica%20Smith.xlsx) of viral replication, while RA-3301 showed good inhibition (2.3 μM on DENV2 and 2.4 μM on DENV4). 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/eed52c82-72b2-4bcf-8b66-670f66047c31)
 
