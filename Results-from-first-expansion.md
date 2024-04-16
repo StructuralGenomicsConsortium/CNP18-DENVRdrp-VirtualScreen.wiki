@@ -13,6 +13,13 @@ The 30 compounds selected in as an early expansion around the three hits were te
 Of the three new compounds [evaluated](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/GreenSite_4_5_24_EC50%20from%20JessicaSmith.xlsx), two showed DENV2 and DENV4 EC<sub>50</sub> above 10 μM (RA-20619 and RA-20623). The third new compound RA-20636, an analogue of RA-3301, showed DENV2 and DENV4 EC<sub>50</sub> in the same range as the parent compound RA-3301. Notably, the cell toxicity (CC<sub>50</sub>) was improved compared to the parent compound (42 μM cf 11 μM).  
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/7df64fdf-8c12-4cf2-99a7-70f7482aa650)
+  
+
+***
+**2024-04-16**  
+The three new hits were tested to determine if they are blocking replication of the virus, and not just luciferase expression. Thus, EC<sub>90</sub> for the RA-20619, RA-20623, and RA-20636 under these conditions were determined and showed that while RA-20636 seem to inhibit luciferase expression, the inhibition on viral replication is modest; 9.7 μM on DENV2 and >10 μM on DENV4. RA-20619 and RA-20623 remain inactive. 
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/f77d81bd-4d30-4b9a-9678-0323c35e06a8)
 
 
 
