@@ -20,17 +20,16 @@ In mid-2023 we started a [virtual screening campaign](https://github.com/Structu
 
 This generated [three hits](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits) that were used as starting point for further exploration. Initially, these showed only antiviral activity but later tests using a WaveDelta assay showed they are likely binding to RdRp. Before this data arrives a first [tentative exploration](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/First-expansion) for the three hits was selected from commercially available sources. These should provide information about what parts are important for binding and will guide future SAR exploration.   
 
-Additional data for these hits show that RA-3301 is the [top compound](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#initial-assay-screening-efforts-and-results) due to favorable aggregation profile and interaction with the DENV2 RdRp in a gelbased assay. Compound 3318 also showed moderate properties in aggregation assay and the gelbased assay, while RA-3272 does not seem to interact with the target in the gelbased assay.  
+Additional data for these hits show that RA-3301 is the [top compound](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#initial-assay-screening-efforts-and-results) due to favorable aggregation profile, interaction with the DENV2 RdRp in a gelbased assay, and confirmed inhibition of viral replication (EC<sub>90</sub>). Compound 3318 also showed moderate properties in aggregation assay and the gelbased assay, while RA-3272 does not seem to interact with the target in the gelbased assay, and the activity on whole cell is likely due to binding other proteins.
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/3090dfca-3ce5-4370-9b33-0b39f48119d3)
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/40fd7598-de7a-4ba5-a775-b3ec64877c90)
 
 
 ***
 ### The first expansion
 In Q1 of 2024, we sent the expansion to the AViDD labs for testing and the results of these efforts are summarized [here](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Results-from-first-expansion). Initial data from the whole cell assay test show that an analogue of RA-3301, compound RA-20636, shows a similar EC<sub>50</sub> as the parent compound but improved CC<sub>50</sub>. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. 
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/612999ff-32da-4436-b7c5-5acd01a48e74)
-
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/0ae7b176-e9d1-46ae-9323-c41b4fe3c278)
 
 ***
 
