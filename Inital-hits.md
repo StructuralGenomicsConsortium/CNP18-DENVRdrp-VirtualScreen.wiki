@@ -16,7 +16,7 @@ Filtering the compounds through the [STOPLIGHT](https://stoplight.mml.unc.edu/) 
 ***
 
 **2023-12-11**  
-Determining EC<sub>50</sub> showed three compounds with antiviral effect below 10 μM: RA-3272, RA-3301, and RA-3318. For each hit outlined below, 10 compounds were purchased as an initials SAR exploration. For RA-3301, that had been previously flagged as a possible PAIN, that element was removed from the structures purchased for [the expansion](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/First-expansion).
+Determining EC<sub>50</sub> in a luciferase inhibition assay showed three compounds with antiviral effect below 10 μM: RA-3272, RA-3301, and RA-3318. For each hit outlined below, 10 compounds were purchased as an initials SAR exploration. For RA-3301, that had been previously flagged as a possible PAIN, that element was removed from the structures purchased for [the expansion](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/First-expansion).
 
 <p align="left">
   <img width="560" height="140" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/916672ce-4946-47f3-a5d9-7c55acf95e43">
@@ -30,6 +30,10 @@ Whole cell toxicity was determined to be above 10 μM, and while this does not r
 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/cb23173e-29a0-4a63-8b51-54b45033ecac)
+
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/35bdd668-03ce-45d5-be2f-f04875c9425d)
+
 
 
 
@@ -46,5 +50,12 @@ The gelbased assay looking at RdRp interaction for the [three hits showed](https
 
 <p align="left">
   <img width="770" height="210" src="https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/7e71dbba-ba24-4bda-ad63-de7cac7ce198)">
-</p>  
+</p>   
+
+***
+
+**2024-04-16**  
+To confirm RA-3272 and RA-3301 are blocking replication of the virus, and not just luciferase expression, EC<sub>90</sub> for the two compounds was determined under these conditions which showed that RA-3272 only expressed moderate inhibition of viral replication, while RA-3301 showed good inhibiton (2.3 μM on DENV2 and 2.4 μM on DENV4). 
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/eed52c82-72b2-4bcf-8b66-670f66047c31)
 
