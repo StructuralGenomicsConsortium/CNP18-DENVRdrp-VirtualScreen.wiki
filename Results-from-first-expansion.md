@@ -17,7 +17,7 @@ Of the three new compounds [evaluated](https://github.com/StructuralGenomicsCons
 
 ***
 **2024-04-16**  
-The three new hits were tested to determine if they are blocking replication of the virus, and not just luciferase expression. Thus, EC<sub>90</sub> for the RA-20619, RA-20623, and RA-20636 under these conditions were determined and showed that while RA-20636 seem to inhibit luciferase expression, the inhibition on viral replication is modest; 9.7 μM on DENV2 and >10 μM on DENV4. RA-20619 and RA-20623 remain inactive. 
+The three new hits were tested to determine if they are blocking replication of the virus, and not just luciferase expression. Thus, EC<sub>90</sub> for the RA-20619, RA-20623, and RA-20636 under these conditions were determined and showed that while RA-20636 seem to inhibit luciferase expression, the inhibition on [viral replication is modest](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/GreenSite_4_12_24_Antiviral%20replication%20Jessica%20Smith.xlsx); 9.7 μM on DENV2 and >10 μM on DENV4. RA-20619 and RA-20623 remain inactive. 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/f77d81bd-4d30-4b9a-9678-0323c35e06a8)
 
