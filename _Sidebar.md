@@ -18,6 +18,12 @@
 
 [[Results from first expansion]]
 
+### Structure-Activity Relationship
+
+[[Second expansion]]
+
+[[Synthetic work for initial SAR]]
+
 ### Biology
 
 [[Tools and assays]]
