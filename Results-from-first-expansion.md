@@ -24,6 +24,7 @@ The three new hits were tested to determine if they are blocking replication of 
 
 
 ***
+## Combined results whole cell data
 **2024-05-31**  
 The first expansion compounds were tested again, and this again showed RA-20636 as an active compound, and also showed that RA-20641 is active - another analogue of RA-3301. Notably, in these whole cell tests, RA-3301 and RA-20641 are comparable in activity. 
 
