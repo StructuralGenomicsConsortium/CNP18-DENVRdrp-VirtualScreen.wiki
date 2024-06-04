@@ -20,23 +20,29 @@ In mid-2023 we started a [virtual screening campaign](https://github.com/Structu
 
 This generated [three hits](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits) that were used as starting point for further exploration. Initially, these showed only antiviral activity but later tests using a WaveDelta assay showed they are likely binding to RdRp. Before this data arrives a first [tentative exploration](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/First-expansion) for the three hits was selected from commercially available sources. These should provide information about what parts are important for binding and will guide future SAR exploration.   
 
-Additional data for these hits show that RA-3301 is the [top compound](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#initial-assay-screening-efforts-and-results) due to favorable aggregation profile, interaction with the DENV2 RdRp in a gelbased assay, and confirmed inhibition of viral replication (EC<sub>90</sub>). Compound 3318 also showed moderate properties in aggregation assay and the gelbased assay, while RA-3272 does not seem to interact with the target in the gelbased assay, and the activity on whole cell is likely due to binding other proteins.
+Additional data for these hits show that RA-3301 is the [top compound](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#initial-assay-screening-efforts-and-results) due to its favorable antiviral replication activity (EC<sub>90</sub>), best _K_<sub>d</sub> of the tested compounds, as well as favorable aggregation profile. The main issue that needs to be addressed with this compound is the very low solubility causing issues in [some assays](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#solubility-issues) and that the CC<sub>50</sub>/EC<sub>50</sub> < 5. 
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/40fd7598-de7a-4ba5-a775-b3ec64877c90)
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/114b3d34-fd0d-4502-900a-826a94a3617c)
 
 
 ***
 ### The first expansion
-In Q1 of 2024, we sent the expansion to the AViDD labs for testing and the results of these efforts are summarized [here](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Results-from-first-expansion). Initial data from the whole cell assay test show that an analogue of RA-3301, compound RA-20636, shows a similar EC<sub>50</sub> as the parent compound but improved CC<sub>50</sub>. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. 
+In Q1 of 2024, the first expansion was sent for testing and the results of these efforts are chelated on this [page](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Results-from-first-expansion). In summary, initial single point data pointed at four compounds with potential activity. After dose-response determination, antiviral replication tests, and whole cell toxicity this was narrowed down to two analogues of RA-3301 that were of interest: RA-20636 and RA-20641.  
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/0ae7b176-e9d1-46ae-9323-c41b4fe3c278)
+Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> > 5. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. As the lower part of the RA-3301 seems to play a minor role for activity this allow us to use this part of the molecule overcome the [issues with solubility](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#solubility-issues). 
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/bc50a9ea-03f8-4d31-8aa7-466928398bae)
+
+***
+### Chemistry efforts
+[Synthetic chemistry](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Synthetic-work-for-initial-SAR) efforts have commenced to do a conservative SAR analysis of RA-3301 and RA-20636. 
+
 
 ***
 
-**April 2024** 
+
+**June 2024** 
 * Expansion sent for testing in SPR at SGC Toronto
-* Expansion sent for testing on whole cell in Hirsch Lab
+* Second expansion arriving soon at UCL
 * Expansion sent for testing in gelbased assay in Gotte Lab
 * Co-crystal efforts ongoing in [Arnold Lab](https://www.researchgate.net/lab/Eddy-Arnold-Lab)
-* Testing hits on mutagenic strains in plannig to support confirmation of binding mode - Baric Lab
-* Chemistry being planned to expand on the new hits
