@@ -31,7 +31,7 @@ In Q1 of 2024, the first expansion was sent for testing and the results of these
 
 Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> > 5. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. As the lower part of the RA-3301 seems to play a minor role for activity this allow us to use this part of the molecule overcome the [issues with solubility](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#solubility-issues). 
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/bc50a9ea-03f8-4d31-8aa7-466928398bae)
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/b66e419b-7d82-4d2f-beaf-f2c08c74b627)
 
 ***
 ### Chemistry efforts
