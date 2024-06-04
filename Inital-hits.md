@@ -63,7 +63,7 @@ To confirm RA-3272 and RA-3301 are blocking replication of the virus, and not ju
 **2024-06-04**  
 The initial hits RA-3272 and RA-3301 have now been tested several times in the nano-luciferase and antiviral replication assays, as well as for toxicity on the Huh7 cell line. This table summarizes the data:
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/b4a6e1ca-016c-43e1-a643-f66cc80edff0)
+![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/1b55333b-a2bb-4ae8-9ec9-e38a21f5f3a7)
 
 
 The raw data can be found in the following files:
