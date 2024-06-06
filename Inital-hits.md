@@ -79,7 +79,3 @@ The raw data can be found in the following files:
 Coming soon!
 
 
-
-***
-## Testing on mutated virus
-Coming soon!
