@@ -21,4 +21,4 @@ A new docking round against the Emanine REAL library was performed, focusing on 
 
 ***
 **2024-05-29**  
-Enamine synthesis completed, compounds on their way to UCL.    
+Enamine synthesis completed, compounds on their way to UCL. Updates will be posted in this [issue](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/issues/5)   
