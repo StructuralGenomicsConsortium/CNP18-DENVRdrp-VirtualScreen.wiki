@@ -2,4 +2,4 @@ The Structural Genomics Consortium (SGC) is collaborating with the Rapidly Emerg
 
 The collaboration is driven by identification and isolation of viral target proteins, and establishing assays to conduct high-throughput screening of various commercial and non-commercial libraries. The aim is to identify hits that can act as starting points for further medicinal chemistry development, that can eventually lead to new drugs we can use to combat viral infections that have potential to spread widely globally. All generated data is available online and updated regularly. 
 
-One promising protein target is the Dengue virus RNA-dependent RNA polymerase (DENV Rdrp).
+One promising protein target is the Dengue virus RNA-dependent RNA polymerase (DENV RdRp). To learn more about the pocket identification and the virtual screen, please look at the [Virtual screen](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Virtual-screen) page.
