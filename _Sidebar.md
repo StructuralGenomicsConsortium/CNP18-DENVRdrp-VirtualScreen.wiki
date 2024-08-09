@@ -18,8 +18,6 @@
 
 [[First expansion]]
 
-[[Results from first expansion]]
-
 ### Structure-Activity Relationship
 
 [[Second expansion]]
