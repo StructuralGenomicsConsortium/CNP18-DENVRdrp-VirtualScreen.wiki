@@ -6,6 +6,8 @@
 
 [[Origins of this Project]]
 
+[[Researchers involved]]
+
 [[Other repositories]]
 
 ### Chemistry
