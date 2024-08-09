@@ -1,5 +1,4 @@
 ## Mutagenic studies to support a virtual screen using HIDDEN GEM
-_**Binding site identified by [Prof Alex Tropsha](https://pharmacy.unc.edu/directory/tropsha/) and [Dr Konstantin Popov](https://pharmacy.unc.edu/directory/kpopov/) ([@kipUNC](https://github.com/kipUNC)) at the UNC Eshelman School of Pharmacy. Dr Popov also lead the virtual screening campaign. Binding site conformation through mutagenic studies was performed by [Prof Ralph Baric](https://sph.unc.edu/adv_profile/ralph-s-baric-phd/) at UNC Gillings School of Global Public Health, and Dr [Vic Tse](https://www.slu.edu/medicine/medical-education/graduate-programs/molecular-microbiology-immunology/faculty/vic-tse.php) at St Louise University, School of Medicine.**_
 
 ***
 
