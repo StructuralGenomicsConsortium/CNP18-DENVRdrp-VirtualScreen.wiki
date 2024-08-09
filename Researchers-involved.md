@@ -1,5 +1,3 @@
-This page describes the contributions made to the Green Site project so far.
-
 ### Project lead
 [**Prof Tim Willson**](https://pharmacy.unc.edu/directory/tmw20653/) ([@tmw20653](https://github.com/tmw20653)), University of North Carolina Chapel Hill, [READDI-AViDD Co-lead](https://readdi-ac.org/about-us/leadership/)  
 
