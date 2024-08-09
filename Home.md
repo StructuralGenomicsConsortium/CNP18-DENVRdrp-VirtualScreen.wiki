@@ -41,7 +41,7 @@ Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> 
 
 ![image](https://github.com/user-attachments/assets/58ae8b7f-b95a-4ce4-8847-9c449cfc9984)
 
-![image](https://github.com/user-attachments/assets/a0739490-6eec-43d0-9b4c-5eb4cccf5c20)
+![image](https://github.com/user-attachments/assets/20f3c2cd-f724-4c26-afc4-7f528c354833)
 
 
 
