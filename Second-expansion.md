@@ -1,5 +1,4 @@
-_**The analysis of the original data was done by [Dr Rebecka Isaksson](https://github.com/RebeckaIsaksson), at UCL School of Pharmacy. The second expansion from Enamine REAL was proposed by [James Wellnitz](https://molecularmodelinglab.github.io/members/james-wellnitz.html) and [Dr Konstantin Popov](https://pharmacy.unc.edu/directory/kpopov/) ([@kipUNC](https://github.com/kipUNC)) at the UNC Eshelman School of Pharmacy.**_
-
+_**Please go to [Researchers involved](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Researchers-involved) for a list of researchers who contributed to this work**_  
 ***
 
 ## Expansion guided by Green Site
