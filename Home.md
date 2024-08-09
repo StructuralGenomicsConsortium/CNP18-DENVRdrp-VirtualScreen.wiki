@@ -31,20 +31,25 @@ Additional data for the three hits /RA-3272, RA-3301, RA-3318) show that RA-3301
 ### The first expansion
 In Q1 of 2024, the first expansion was sent for testing and the results of these efforts are chelated on this [page](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Results-from-first-expansion). In summary, initial single point data pointed at four compounds with potential activity. After dose-response determination, antiviral replication tests, and whole cell toxicity this was narrowed down to two analogues of RA-3301 that were of interest: RA-20636 and RA-20641.  
 
-Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> > 5. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. As the lower part of the RA-3301 seems to play a minor role for activity this allow us to use this part of the molecule overcome the [issues with solubility](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#solubility-issues). 
+Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> > 5. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. The lower part of the RA-3301 seems to play a minor role for activity this could allow us to use this part of the molecule overcome the [issues with solubility](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#solubility-issues). Notably, the retained activity may also be due the chloro-pyridine acting as a [covalent S<sub>N</sub>Ar warhead](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/First-expansion#is-ra-20641-covalent).    
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/dd1a1749-5fe6-4faf-b079-c2b8e47f2d58)
 
 ***
 ### Chemistry efforts
-[Synthetic chemistry](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Synthetic-work-for-initial-SAR) efforts have commenced to do a conservative SAR analysis of RA-3301 and RA-20636. 
+[Synthetic chemistry](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Synthetic-work-for-initial-SAR) efforts have commenced to do a conservative SAR analysis of RA-3301 and RA-20636. A combination of custom synthesis and in-house synthesis generated 31 compounds that were send for testing. The results are outlined below:
+
+![image](https://github.com/user-attachments/assets/58ae8b7f-b95a-4ce4-8847-9c449cfc9984)
+
+![image](https://github.com/user-attachments/assets/a0739490-6eec-43d0-9b4c-5eb4cccf5c20)
+
 
 
 ***
 
 
-**June 2024** 
-* Expansion sent for testing in SPR at SGC Toronto
-* Second expansion arriving soon at UCL
-* Expansion sent for testing in gelbased assay in Gotte Lab
+**August 2024** 
+* Second expansion evaluation at SGC Toronto (protein interaction and aggregation)
+* Third expansion planing
+* First and Second expansion proposed for testing in gelbased assay in Gotte Lab
 * Co-crystal efforts ongoing in [Arnold Lab](https://www.researchgate.net/lab/Eddy-Arnold-Lab)
