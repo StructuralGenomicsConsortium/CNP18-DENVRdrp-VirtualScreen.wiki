@@ -2,8 +2,6 @@
 _**Please go to [Researchers involved](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Researchers-involved) for a list of researchers who contributed to this work**_  
 ***
 
-
-***
 **2024-04-10**  
 _There were issues in delivery related to these results and thus they are to be viewed as preliminary until the tests can be repeated to can confirm the results._  
 
