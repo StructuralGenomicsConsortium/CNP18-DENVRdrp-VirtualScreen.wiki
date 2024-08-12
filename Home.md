@@ -33,15 +33,26 @@ In Q1 of 2024, the first expansion was sent for testing and the results of these
 
 Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> > 5. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. The lower part of the RA-3301 seems to play a minor role for activity this could allow us to use this part of the molecule overcome the [issues with solubility](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#solubility-issues). Notably, the retained activity may also be due the chloro-pyridine acting as a [covalent S<sub>N</sub>Ar warhead](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/First-expansion#is-ra-20641-covalent).    
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/dd1a1749-5fe6-4faf-b079-c2b8e47f2d58)
+![image](https://github.com/user-attachments/assets/0aa776c1-31ab-4f48-8a07-18005dbf606a)
 
 ***
-### Chemistry efforts
-[Synthetic chemistry](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Synthetic-work-for-initial-SAR) efforts have commenced to do a conservative SAR analysis of RA-3301 and RA-20636. A combination of custom synthesis and in-house synthesis generated 31 compounds that were send for testing. The results are outlined below:
+### SAR from second expansion
+[Synthetic chemistry](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Synthetic-work-for-initial-SAR) efforts have commenced to do a conservative SAR analysis of RA-3301 and RA-20636. A combination of custom synthesis and in-house synthesis generated 31 compounds that were send for testing. The results are summarized below and a detailed description can be found [here for RA-3301](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Second-expansion#ra-3301-initial-sar) and [here for RA-20636](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Second-expansion#ra-20636-initial-sar).
 
-![image](https://github.com/user-attachments/assets/58ae8b7f-b95a-4ce4-8847-9c449cfc9984)
+* Resynthesizing RA-3301 and RA-20636 was successful and yielded comparable EC<sub>50</sub> to previous batches.  
 
-![image](https://github.com/user-attachments/assets/20f3c2cd-f724-4c26-afc4-7f528c354833)
+* Expanding around RA-20636 generated only 1 compound of 6 with similar EC<sub>50</sub> as the parent compound. Taking into account the aggregation issues and less than excellent therapeutic window, further expansion will depend on the results from aggregation and toxicity tests on RA-188638.  
+
+* Our assumption regarding RA-20641 showing we can change the lower part freely (that was backed up by computational modeling) of RA-3301 was too hasty - only 3 compounds of 23 showed comparable EC<sub>50</sub> as RA-3301 with 2 only keeping activity towards DENV2.  
+
+* Concerns regarding the PAIN motif remains - data indicate a significant part of the activity is from this part of the molecule, some from the nitrile, and a small part for the benzene ring of the quinoline.  
+
+* Third expansion efforts will focus on confirming the possible Mannich Phenol activity from the PAIN motif.  
+
+![image](https://github.com/user-attachments/assets/aed5b9e3-ba10-439d-840a-16e16de78c45)
+
+
+
 
 
 
