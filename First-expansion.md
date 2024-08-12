@@ -45,18 +45,18 @@ The three new hits were tested to determine if they are blocking replication of 
 
 
 ***
-## Combined results whole cell data
+
 **2024-05-31**  
 The first expansion compounds were tested again, and this again showed RA-20636 as an active compound, and also showed that RA-20641 is active - another analogue of RA-3301. Notably, in these whole cell tests, RA-3301 and RA-20641 are comparable in activity. 
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/707d91ce-ce88-4ef4-bf5a-5728b8461de0)  
+![image](https://github.com/user-attachments/assets/815afa5b-9fd6-4510-baaa-8263a7c3ff79)  
 
 
 
 
 While the [second expansion](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Second-expansion) was determined before these results, this adds to our perception that it's the head group if the molecule that is important for binding, allowing us to use the lower part to overcome some of the solubility and toxicity issues associated with RA-3301. Notably, **CC<sub>50</sub>/EC<sub>50</sub> > 8 for RA-20641** (c.f >3.5 for RA-3301). The lower part of RA-3301 is the motif that was flagged as a [possible PAIN](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/VS_Green%20site_Phenotypic%20hits_Pains.smi) in initial screens.  
 
-
+## Combined results whole cell data
 The combined results for the expansion hits are listed below cf. RA-3301:  
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/assets/135242493/4d461f76-8c6c-4dd6-a88d-ff4460996c79)  
