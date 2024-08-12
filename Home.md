@@ -33,7 +33,7 @@ In Q1 of 2024, the first expansion was sent for testing and the results of these
 
 Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> > 5. Notably, in this compound the motif that presented as a possible PAIN in the parent compound has been removed. The lower part of the RA-3301 seems to play a minor role for activity this could allow us to use this part of the molecule overcome the [issues with solubility](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Inital-hits#solubility-issues). Notably, the retained activity may also be due the chloro-pyridine acting as a [covalent S<sub>N</sub>Ar warhead](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/First-expansion#is-ra-20641-covalent).    
 
-![image](https://github.com/user-attachments/assets/0aa776c1-31ab-4f48-8a07-18005dbf606a)
+![image](https://github.com/user-attachments/assets/c6ec2cc2-00a7-46b6-bcf7-d1e61d6d9495)
 
 ***
 ### SAR from second expansion
