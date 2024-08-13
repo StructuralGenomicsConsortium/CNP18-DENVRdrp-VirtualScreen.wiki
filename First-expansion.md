@@ -73,5 +73,5 @@ The raw data can be found in the following files:
 ## Is RA-20641 covalent?
 
 **2024-08-08**
-After literature review, we conclude that the activity of RA-20641 is likely down to the 2-chloropyridine acting as a covalent S<sub>N</sub>Ar warhead. This has been reported in literature by for example [Fairhurst et al. in MedChemComm 2017](https://doi.org/10.1039/C7MD00213K), [Gerstenecker et al. in Cancers 2021](https://doi.org/10.3390/cancers13205133), [Hall et al. in ACS MedChem Letters 2021](https://doi.org/10.1021/acsmedchemlett.2c00134), and notably in this paper on SARS inhibitors based on 2-chloroquinoline structures - [Kattula et al. Int. J. Biol. Macromol. 2023].(https://doi.org/10.1016/j.ijbiomac.2023.124772)
+After literature review, we conclude that the activity of RA-20641 is likely down to the 2-chloropyridine acting as a covalent S<sub>N</sub>Ar warhead. This has been reported in literature by for example [Fairhurst et al. in MedChemComm 2017](https://doi.org/10.1039/C7MD00213K), [Gerstenecker et al. in Cancers 2021](https://doi.org/10.3390/cancers13205133), [Hall et al. in ACS MedChem Letters 2021](https://doi.org/10.1021/acsmedchemlett.2c00134), and notably in this paper on SARS inhibitors based on 2-chloroquinoline structures - [Kattula et al. Int. J. Biol. Macromol. 2023](https://doi.org/10.1016/j.ijbiomac.2023.124772).
 
