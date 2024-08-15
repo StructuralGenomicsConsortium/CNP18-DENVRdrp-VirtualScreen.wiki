@@ -39,9 +39,9 @@ Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> 
 ### SAR from second expansion
 [Synthetic chemistry](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Synthetic-work-for-initial-SAR) efforts have commenced to do a conservative SAR analysis of RA-3301 and RA-20636. A combination of custom synthesis and in-house synthesis generated 31 compounds that were send for testing. The results are summarized below and a detailed description can be found [here for RA-3301](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Second-expansion#ra-3301-initial-sar) and [here for RA-20636](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Second-expansion#ra-20636-initial-sar).
 
-* Resynthesizing RA-3301 and RA-20636 was successful and yielded comparable EC<sub>50</sub> to previous batches.  
+* Resynthesizing RA-3301 was successful and yielded comparable EC<sub>50</sub> to previous batches.  
 
-* Expanding around RA-20636 generated only 1 compound of 6 with similar EC<sub>50</sub> as the parent compound. Taking into account the aggregation issues and less than excellent therapeutic window, further expansion will depend on the results from aggregation and toxicity tests on RA-188638.  
+* Expanding around RA-20636 generated only 2 compounds of 6 with similar EC<sub>50</sub> as the parent compound. Taking into account the aggregation issues and less than excellent therapeutic window of RA-20636, further expansion will depend on the results from aggregation and toxicity these two new analogues.  
 
 * Our assumption regarding RA-20641 showing we can change the lower part freely (that was backed up by computational modeling) of RA-3301 was too hasty - only 3 compounds of 23 showed comparable EC<sub>50</sub> as RA-3301 with 2 only keeping activity towards DENV2.  
 
