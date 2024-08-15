@@ -51,9 +51,11 @@ After initially expecting to have some room to move regarding the bottom part of
 ![image](https://github.com/user-attachments/assets/6cc2c9c8-1d07-4f00-8416-337338fd914c)  
 
 ### RA-20636 Initial SAR
-* The hit was resynthesized and showed the same activity as the first batch.  
+* Due to expensive starting materials, the original hit has not yet been synthesized.  
 
-* Notably, RA-20636 does not contain the same PAIN motif as RA-3301, and adding that to the head group of RA-20636 made the compound inactive.   
+* Two analogues of RA-20636 (RA-189025 and RA-188638) showed similar activity as the parent compound.  
+
+* Notably, RA-20636 does not contain the same PAIN motif as RA-3301, and adding that motif to the head group of RA-20636 made the compound inactive.   
 
 * Adding an amide bond to replace the amine bond of RA-20636, was highly unfavored (RA-188587).   
 
@@ -62,8 +64,8 @@ After initially expecting to have some room to move regarding the bottom part of
 * Some activity loss was also observed with RA-188580, where the trifluoro motif was exchanged for a chloro.  
 
 
-_There seems to be a limited move forward with this molecule, notably RA-20636 shows aggregation which might result in a false positive response._  
+_There seems to be a limited moves forward with this molecule, notably RA-20636 shows aggregation which might result in a false positive response._  
 
 _Aggregation and toxicity studies will be important to determine the feasibility of moving forward with this hit; EC<sub>90</sub> has been >5 μM and in addition the the aggregation issues, the therapeutic window is <5 when comparing CC<sub>50</sub> and EC<sub>90</sub>._  
 
-![image](https://github.com/user-attachments/assets/539ec500-dd38-44d2-ac25-1f98750ec19a)
+![image](https://github.com/user-attachments/assets/3afc76a0-c240-4bb0-b8f7-0d2c6822d560)
