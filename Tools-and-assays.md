@@ -6,3 +6,5 @@ In June 2024 the following cascade was established for the continued exploration
 
 
 All labs involved in testing are listed [here](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Researchers-involved).
+
+Note [this review of the dangers aggregation pose to in vitro assays](https://www.ncbi.nlm.nih.gov/books/NBK442297/).
