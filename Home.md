@@ -12,7 +12,15 @@ You can also explore [Other Repositories](https://github.com/StructuralGenomicsC
 
 
 ***
-***
+***  
+
+_**The work done around the lead compound, RA-3301, has been summarized [here](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/What-do-we-know-about-RA-3301%3F)**_  
+
+
+
+
+
+
 
 ## The Story So Far  
 
