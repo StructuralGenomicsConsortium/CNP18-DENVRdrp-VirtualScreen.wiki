@@ -79,7 +79,7 @@ _Aggregation and toxicity studies will be important to determine the feasibility
 
 A selection of compounds have been evaluated by Analiza for kinetic solubility:
 
-* Two of the compounds designed with improved predicted cLogP showed an improved solubility in the assay (RA-188576 and RA-188548).  
+* Two of the compounds designed to improve solubility either through reduced predicted cLogP (RA-188576) or moving away from the flat rings of RA-3301 (RA-188584). Both these compounds showed an improved solubility in the assay.  
 * Four of the compounds show poor solubility, as expected given the lipophilicity of the compound (RA-188637, RA-188642, RA-188646, and RA-189025).   
 * Surprisingly, RA-188643 showed moderate solubility despite its lipophilic structure. 
 
