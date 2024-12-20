@@ -5,7 +5,7 @@ _**Please go to [Researchers involved](https://github.com/StructuralGenomicsCons
 
 In the third series of compounds to explore the SAR of RA-3301, emphasis was placed on trying to ascertain if the Mannish phenol motif of the compound is a PAIN element and if activity is connected to this phenol. Ten compounds were synthesized in-house, structures outlined below along with results. 
 
-The compounds antiviral activity, along with toxicity has been determined for active compounds. In general the activity seems to be much lower than for other compounds, comparing the new batch of RA-188637 with the previously reported data showed a 3-fold reduction in activity. Because of this the compounds will be tested again. The results of the [antiviral] and [toxicity] is summarized here: 
+The compounds antiviral activity, along with toxicity has been determined for active compounds. In general the activity seems to be much lower than for other compounds, comparing the new batch of RA-188637 with the previously reported data showed a 3-fold reduction in activity. Because of this the compounds will be tested again. The results of the [antiviral and toxicity](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/blob/main/Virtual%20screen%20GS%20raw%20data/UCL0023_10_24_24_EC50CC50_Jessica%20Smith_CNP18.xlsx) tests are summarized here: 
 
 * A lot of the activity of RA-3301 seems to come from a hydroxy bond via the phenol; methylating RA-3301 to compound RA-189176 showed complete loss of activity.   
 * Notably, removing the phenol from RA-188637 (compound RA-189175) did not show any loss of activity.   
