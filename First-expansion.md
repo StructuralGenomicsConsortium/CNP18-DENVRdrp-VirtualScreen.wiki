@@ -81,7 +81,10 @@ After literature review, we conclude that the activity of RA-20641 is likely dow
 ## Additional results 
 **2024-12-20**  
 
-Three of the above compounds have been evaluated for kinetic solubility at Analiza: RA-3301, RA-20636, and RA-20641. Solubility is poor for RA-3301 and RA-20641, while RA-20636 showed good solubility. However, due to the lack of easily accessed SAR for this compound, the [series around RA-20636](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Second-expansion#ra-20636-initial-sar) has been closed. 
+Three of the above compounds have been evaluated for kinetic solubility at Analiza: RA-3301, RA-20636, and RA-20641. Solubility is poor for RA-3301 and RA-20641, while RA-20636 showed good solubility. However, due to the lack of easily accessed SAR for this compound, the [series around RA-20636](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Second-expansion#ra-20636-initial-sar) has been closed.  
+
+![image](https://github.com/user-attachments/assets/73bf42c0-404e-4365-9b9c-a88bfd719b84)  
+ 
 
 **These compounds have also been evaluated in the DENV2 RdRp gelbased assay and neither were able to inhibit the RNA production, raising questions regarding where these compounds are binding on the full-length DNEV2 NS5 protein.**
 
