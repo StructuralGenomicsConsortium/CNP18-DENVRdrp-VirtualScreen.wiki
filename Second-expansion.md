@@ -86,5 +86,7 @@ A selection of compounds have been evaluated by Analiza for kinetic solubility:
 ![image](https://github.com/user-attachments/assets/2e5f73b4-661d-45d9-a588-351188175f11)  
 
 
-**Compounds RA-188549, RA-188635, RA-188637, RA-188643, and RA-189025 have also been tested further in the gelbased assay to determine their inhibitory effect on DENV2 RdRp. Unfortunately, all compounds failed to inhibit RNA production by the DENV2 RdRp.**
+* **Compounds RA-188584, RA-188635, RA-188637, RA-188643, and RA-189025 have also been tested further in the gelbased assay to determine their inhibitory effect on DENV2 RdRp. Unfortunately, all compounds failed to inhibit RNA production by the DENV2 RdRp.**  
+
+* **In addition to this, crystal soaking has been attempted with RA-188584 to DENV2 RdRp but showed no results, possibly due to the less than ideal solubility.**
 
