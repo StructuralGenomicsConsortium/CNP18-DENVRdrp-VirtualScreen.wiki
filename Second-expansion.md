@@ -69,3 +69,22 @@ _There seems to be a limited moves forward with this molecule, notably RA-20636 
 _Aggregation and toxicity studies will be important to determine the feasibility of moving forward with this hit; EC<sub>90</sub> has been >5 μM and in addition the the aggregation issues, the therapeutic window is <5 when comparing CC<sub>50</sub> and EC<sub>90</sub>._  
 
 ![image](https://github.com/user-attachments/assets/3afc76a0-c240-4bb0-b8f7-0d2c6822d560)
+
+
+
+***
+## Additional data Second Expansion  
+
+**2024-12-20**  
+
+A selection of compounds have been evaluated by Analiza for kinetic solubility:
+
+* Two of the compounds designed with improved predicted cLogP showed an improved solubility in the assay (RA-188576 and RA-188548).  
+* Four of the compounds show poor solubility, as expected given the lipophilicity of the compound (RA-188637, RA-188642, RA-188646, and RA-189025).   
+* Surprisingly, RA-188643 showed moderate solubility despite its lipophilic structure. 
+
+![image](https://github.com/user-attachments/assets/2e5f73b4-661d-45d9-a588-351188175f11)  
+
+
+**Compounds RA-188549, RA-188635, RA-188637, RA-188643, and RA-189025 have also been tested further in the gelbased assay to determine their inhibitory effect on DENV2 RdRp. Unfortunately, all compounds failed to inhibit RNA production by the DENV2 RdRp.**
+
