@@ -86,5 +86,7 @@ Three of the above compounds have been evaluated for kinetic solubility at Anali
 ![image](https://github.com/user-attachments/assets/73bf42c0-404e-4365-9b9c-a88bfd719b84)  
  
 
-**These compounds have also been evaluated in the DENV2 RdRp gelbased assay and neither were able to inhibit the RNA production, raising questions regarding where these compounds are binding on the full-length DNEV2 NS5 protein.**
+* **These compounds have also been evaluated in the DENV2 RdRp gelbased assay and neither were able to inhibit the RNA production, raising questions regarding where these compounds are binding on the full-length DNEV2 NS5 protein.**
+
+* **Further, crystal soaking has been attempted for RA-3301 and RA-20641 but neither attempt was successful due to the poor solubility of the compounds.**
 
