@@ -49,26 +49,35 @@ Especially RA-20641 shows retained activity and CC<sub>50</sub>/EC<sub>50</sub> 
 
 * Resynthesizing RA-3301 was successful and yielded comparable EC<sub>50</sub> to previous batches.  
 
-* Expanding around RA-20636 generated only 2 compounds of 6 with similar EC<sub>50</sub> as the parent compound. Taking into account the aggregation issues and less than excellent therapeutic window of RA-20636, further expansion will depend on the results from aggregation and toxicity these two new analogues.  
+* Expanding around RA-20636 generated only 2 compounds of 6 with similar EC<sub>50</sub> as the parent compound. Taking into account the aggregation issues and less than excellent therapeutic window of RA-20636. After further analysis, **exploring this compound has been put on hold** due to the limited avenues to move forward.    
 
 * Our assumption regarding RA-20641 showing we can change the lower part freely (that was backed up by computational modeling) of RA-3301 was too hasty - only 3 compounds of 23 showed comparable EC<sub>50</sub> as RA-3301 with 2 only keeping activity towards DENV2.  
-
-* Concerns regarding the PAIN motif remains - data indicate a significant part of the activity is from this part of the molecule, some from the nitrile, and a small part for the benzene ring of the quinoline.  
-
-* Third expansion efforts will focus on confirming the possible Mannich Phenol activity from the PAIN motif.  
+ 
 
 ![image](https://github.com/user-attachments/assets/aed5b9e3-ba10-439d-840a-16e16de78c45)
 
+### SAR from third and fourth expansions  
+The data from the [third](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Third-expansion) and [fourth](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/Fourth-expansion) expansion show that the SAR around RA-3301 remains challenging to establish. Further, our current SAR is driven by antiviral activity as we are yet to confirm activity on RA-3301 or any of it's analogues using SPR, in  the picogreen assay, or the gelbased assay.
+
+In the third and fourth expansions we were able to conclude:
+* That the PAIN motif is not causing toxicity, but instead the phenol is generating a significant part of the activity of the molecule.   
+* The hydroxy group can be removed replaced by a fluoro-group and the isoindole ring can be opened, which presents better synthetic variability.  
+* The lack of RdRp inhibition but in some cases binding to DENV2 NS5, has raised the question of where these compounds are binding. An MTase assay is being developed to check is the compounds are binding to that part of DENV2 NS5.   
 
 
+***
+ 
+
+**What we know of RA-3301 has been summarized [here](https://github.com/StructuralGenomicsConsortium/CNP18-DENVRdrp-VirtualScreen/wiki/What-do-we-know-about-RA-3301%3F).**
 
 
 
 ***
 
 
-**August 2024** 
-* Second expansion evaluation at SGC Toronto (protein interaction and aggregation)
-* Third expansion planing
-* First and Second expansion proposed for testing in gelbased assay in Gotte Lab
-* Co-crystal efforts ongoing in [Arnold Lab](https://www.researchgate.net/lab/Eddy-Arnold-Lab)
+**Dec 2024**  
+The synthetic efforts in this project is slowing down until we can figure out:
+* if the compounds are binding DENV2 MTase,  
+* if the compounds aggregation profiles are the cause of the antiviral activity (potential false positives).  
+
+
